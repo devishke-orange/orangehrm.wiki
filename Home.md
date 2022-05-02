@@ -1,1 +1,1 @@
-Welcome to the OrangeHRM Wiki!
+# Welcome to the OrangeHRM Wiki!
